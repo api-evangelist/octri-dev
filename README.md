@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Octri is an API tooling platform that converts an OpenAPI, Swagger, Postman or AsyncAPI specification into four products that rebuild on every spec change — API Studio (hosted API documentation and guides on the customer's own domain), SDK Studio (client libraries in ten languages — TypeScript, Python, Go, Java, Kotlin, Ruby, PHP, Rust, Swift and Dart — published to their native package registries), a hosted MCP Server that exposes endpoints as tools for AI agents in Claude, Cursor and other MCP clients, and Monitoring that reports errors and traces from both the generated SDKs and the API itself.
+Octri provides a platform that converts a single OpenAPI specification into four hosted products: API Studio for polished documentation on a custom domain, SDK Studio delivering client libraries in ten languages (TypeScript, Python, Go, Java, Kotlin, Ruby, PHP, Rust, Swift, Dart) published to their native registries, an MCP Server exposing endpoints as tools for AI agents such as Claude and Cursor, and Monitoring that captures errors and traces from both the API and generated SDKs. The service includes a developer portal, extensive guides, and a JSON Schema for project configuration, enabling teams to quickly generate docs, SDKs, AI‑ready endpoints, and production‑grade monitoring without managing infrastructure.
 
-**Areas:** Company · API · OpenAPI · Documentation · SDK · Monitoring · MCP · API Tooling · API Documentation · SDK Generation · Model Context Protocol · API Monitoring
+**Areas:** Company · OpenAPI · Documentation · SDK · Monitoring · MCP · API Tooling · API Documentation · SDK Generation · API Monitoring · SDK Monitoring
 
 ## Octri on APIs.io
 
@@ -75,34 +75,45 @@ Everything profiled for Octri is published on APIs.io rather than in this reposi
 ### APIs (2)
 
 - [Octri Platform API](https://apis.io/apis/octri-dev/octri-dev-platform-api/) — Octri's platform API powers the hosted products described at octri.dev — API Studio, SDK Studio, Monitoring and MCP Server — and is driven by the @octri/cli…
-- [Octri API](https://apis.io/apis/octri-dev/octri-dev-api/) — Octri API as documented publicly: 124 operations. Contract generated from the documentation by API Evangelist (2026-11-04); not the provider's own document.
+- [Octri API](https://apis.io/apis/octri-dev/octri-dev-api/) — Octri API as documented publicly: 67 operations. Contract generated from the documentation by API Evangelist (2026-11-04); not the provider's own document.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### MCP servers (1)
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Octri Dev Webhooks](https://apis.io/asyncapis/octri-dev/octri-dev-webhooks/)
+
+#### MCP servers (3)
 
 Model Context Protocol servers that expose the API to agents.
 
-- [octri-dev-mcp.yml](https://apis.io/servers/octri-dev/octri-dev-mcp-yml/)
+- [Moved to /providers/octri-dev/](https://apis.io/servers/octri-dev/octri-dev-mcp-yml/)
+- [@octri/mcp](https://apis.io/servers/octri-dev/octri-mcp/)
+- [overview](https://apis.io/servers/octri-dev/overview/)
 
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Octri Dev Agentic Access](https://apis.io/agentic-access/octri-dev/octri-dev-agentic-access/)
+- [Octri Agentic Access](https://apis.io/agentic-access/octri-dev/octri-dev-agentic-access/)
 
-#### JSON Schema (7)
+#### JSON Schema (10)
 
 The data models the API reads and writes.
 
+- [GetV1BatchesIdResponse](https://apis.io/schemas/octri-dev/octri-dev-get-v1-batches-id-response/)
 - [octri.json](https://apis.io/schemas/octri-dev/octri-dev-octri-config/)
-- [PostAudioSpeechRequest](https://apis.io/schemas/octri-dev/octri-dev-post-audio-speech-request/)
+- [PostAssistantsResponse](https://apis.io/schemas/octri-dev/octri-dev-post-assistants-response/)
 - [PostAudioTranscriptionsRequest](https://apis.io/schemas/octri-dev/octri-dev-post-audio-transcriptions-request/)
 - [PostCustomersRequest](https://apis.io/schemas/octri-dev/octri-dev-post-customers-request/)
 - [PostCustomersResponse](https://apis.io/schemas/octri-dev/octri-dev-post-customers-response/)
 - [PostInvoicesRequest](https://apis.io/schemas/octri-dev/octri-dev-post-invoices-request/)
+- [PostRefundsResponse](https://apis.io/schemas/octri-dev/octri-dev-post-refunds-response/)
+- [PostV1BatchesRequest](https://apis.io/schemas/octri-dev/octri-dev-post-v1-batches-request/)
 - [PostV1BatchesResponse](https://apis.io/schemas/octri-dev/octri-dev-post-v1-batches-response/)
 
 #### JSON-LD (1)
@@ -121,20 +132,26 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Octri Dev Authentication](https://apis.io/security/octri-dev/octri-dev-authentication/)
-- [Octri Dev Domain Security](https://apis.io/security/octri-dev/octri-dev-domain-security/)
+- [Octri Authentication](https://apis.io/security/octri-dev/octri-dev-authentication/)
+- [Octri Domain Security](https://apis.io/security/octri-dev/octri-dev-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Octri Dev Plans Pricing](https://apis.io/plans/octri-dev/octri-dev-plans-pricing/)
+- [Octri Plans Pricing](https://apis.io/plans/octri-dev/octri-dev-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Octri Dev Rate Limits](https://apis.io/rate-limits/octri-dev/octri-dev-rate-limits/)
+- [Octri Rate Limits](https://apis.io/rate-limits/octri-dev/octri-dev-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Octri Finops](https://apis.io/finops/octri-dev/octri-dev-finops/)
 
 ## Where to find this API
 
