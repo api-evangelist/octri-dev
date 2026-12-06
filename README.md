@@ -72,10 +72,62 @@ Octri provides a platform that converts a single OpenAPI specification into four
 
 Everything profiled for Octri is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/octri-dev/](https://apis.io/providers/octri-dev/)** — or go straight to one of the APIs or properties below.
 
-### APIs (2)
+### APIs (54)
 
 - [Octri Platform API](https://apis.io/apis/octri-dev/octri-dev-platform-api/) — Octri's platform API powers the hosted products described at octri.dev — API Studio, SDK Studio, Monitoring and MCP Server — and is driven by the @octri/cli…
-- [Octri API](https://apis.io/apis/octri-dev/octri-dev-api/) — Octri API as documented publicly: 67 operations. Contract generated from the documentation by API Evangelist (2026-11-04); not the provider's own document.
+- [Octri Access Requests API](https://apis.io/apis/octri-dev/octri-dev-access-requests-api/) — The Access Requests API from Octri — 1 operation(s) for access requests.
+- [Octri Accounts API](https://apis.io/apis/octri-dev/octri-dev-accounts-api/) — The Accounts API from Octri — 12 operation(s) for accounts.
+- [Octri Agents API](https://apis.io/apis/octri-dev/octri-dev-agents-api/) — The Agents API from Octri — 1 operation(s) for agents.
+- [Octri App API](https://apis.io/apis/octri-dev/octri-dev-app-api/) — The App API from Octri — 1 operation(s) for app.
+- [Octri Apple Pay API](https://apis.io/apis/octri-dev/octri-dev-apple-pay-api/) — The Apple Pay API from Octri — 1 operation(s) for apple pay.
+- [Octri Asset Report API](https://apis.io/apis/octri-dev/octri-dev-asset-report-api/) — The Asset Report API from Octri — 4 operation(s) for asset report.
+- [Octri Assistants API](https://apis.io/apis/octri-dev/octri-dev-assistants-api/) — The Assistants API from Octri — 2 operation(s) for assistants.
+- [Octri Audio API](https://apis.io/apis/octri-dev/octri-dev-audio-api/) — The Audio API from Octri — 2 operation(s) for audio.
+- [Octri Batches API](https://apis.io/apis/octri-dev/octri-dev-batches-api/) — The Batches API from Octri — 2 operation(s) for batches.
+- [Octri Broadcasts API](https://apis.io/apis/octri-dev/octri-dev-broadcasts-api/) — The Broadcasts API from Octri — 1 operation(s) for broadcasts.
+- [Octri Carddetails API](https://apis.io/apis/octri-dev/octri-dev-carddetails-api/) — The Carddetails API from Octri — 1 operation(s) for carddetails.
+- [Octri Chat Completions API](https://apis.io/apis/octri-dev/octri-dev-chat-completions-api/) — The Chat Completions API from Octri — 2 operation(s) for chat completions.
+- [Octri Conversations API](https://apis.io/apis/octri-dev/octri-dev-conversations-api/) — The Conversations API from Octri — 3 operation(s) for conversations.
+- [Octri Cra API](https://apis.io/apis/octri-dev/octri-dev-cra-api/) — The Cra API from Octri — 1 operation(s) for cra.
+- [Octri Customers API](https://apis.io/apis/octri-dev/octri-dev-customers-api/) — The Customers API from Octri — 1 operation(s) for customers.
+- [Octri Dashboard User API](https://apis.io/apis/octri-dev/octri-dev-dashboard-user-api/) — The Dashboard User API from Octri — 2 operation(s) for dashboard user.
+- [Octri Deployments API](https://apis.io/apis/octri-dev/octri-dev-deployments-api/) — The Deployments API from Octri — 5 operation(s) for deployments.
+- [Octri Directories API](https://apis.io/apis/octri-dev/octri-dev-directories-api/) — The Directories API from Octri — 1 operation(s) for directories.
+- [Octri Droplets API](https://apis.io/apis/octri-dev/octri-dev-droplets-api/) — The Droplets API from Octri — 4 operation(s) for droplets.
+- [Octri Emails API](https://apis.io/apis/octri-dev/octri-dev-emails-api/) — The Emails API from Octri — 3 operation(s) for emails.
+- [Octri Events API](https://apis.io/apis/octri-dev/octri-dev-events-api/) — The Events API from Octri — 2 operation(s) for events.
+- [Octri Fdx API](https://apis.io/apis/octri-dev/octri-dev-fdx-api/) — The Fdx API from Octri — 1 operation(s) for fdx.
+- [Octri Files API](https://apis.io/apis/octri-dev/octri-dev-files-api/) — The Files API from Octri — 1 operation(s) for files.
+- [Octri Fin API](https://apis.io/apis/octri-dev/octri-dev-fin-api/) — The Fin API from Octri — 1 operation(s) for fin.
+- [Octri Identity Verification API](https://apis.io/apis/octri-dev/octri-dev-identity-verification-api/) — The Identity Verification API from Octri — 1 operation(s) for identity verification.
+- [Octri Invoices API](https://apis.io/apis/octri-dev/octri-dev-invoices-api/) — The Invoices API from Octri — 1 operation(s) for invoices.
+- [Octri Legacy API](https://apis.io/apis/octri-dev/octri-dev-legacy-api/) — The Legacy API from Octri — 1 operation(s) for legacy.
+- [Octri Live API](https://apis.io/apis/octri-dev/octri-dev-live-api/) — The Live API from Octri — 3 operation(s) for live.
+- [Octri Mail API](https://apis.io/apis/octri-dev/octri-dev-mail-api/) — The Mail API from Octri — 1 operation(s) for mail.
+- [Octri Messages API](https://apis.io/apis/octri-dev/octri-dev-messages-api/) — The Messages API from Octri — 3 operation(s) for messages.
+- [Octri Octri API](https://apis.io/apis/octri-dev/octri-dev-octri-api-api/) — The Octri API API from Octri — 1 operation(s) for octri api.
+- [Octri Organization API](https://apis.io/apis/octri-dev/octri-dev-organization-api/) — The Organization API from Octri — 3 operation(s) for organization.
+- [Octri Orgs API](https://apis.io/apis/octri-dev/octri-dev-orgs-api/) — The Orgs API from Octri — 2 operation(s) for orgs.
+- [Octri Originkeys API](https://apis.io/apis/octri-dev/octri-dev-originkeys-api/) — The Originkeys API from Octri — 1 operation(s) for originkeys.
+- [Octri Pay Pal API](https://apis.io/apis/octri-dev/octri-dev-pay-pal-api/) — The Pay Pal API from Octri — 1 operation(s) for pay pal.
+- [Octri Pets API](https://apis.io/apis/octri-dev/octri-dev-pets-api/) — The Pets API from Octri — 1 operation(s) for pets.
+- [Octri Portfolio Memberships API](https://apis.io/apis/octri-dev/octri-dev-portfolio-memberships-api/) — The Portfolio Memberships API from Octri — 1 operation(s) for portfolio memberships.
+- [Octri Projects API](https://apis.io/apis/octri-dev/octri-dev-projects-api/) — The Projects API from Octri — 8 operation(s) for projects.
+- [Octri Refunds API](https://apis.io/apis/octri-dev/octri-dev-refunds-api/) — The Refunds API from Octri — 1 operation(s) for refunds.
+- [Octri Repos API](https://apis.io/apis/octri-dev/octri-dev-repos-api/) — The Repos API from Octri — 3 operation(s) for repos.
+- [Octri Responses API](https://apis.io/apis/octri-dev/octri-dev-responses-api/) — The Responses API from Octri — 2 operation(s) for responses.
+- [Octri Sessions API](https://apis.io/apis/octri-dev/octri-dev-sessions-api/) — The Sessions API from Octri — 2 operation(s) for sessions.
+- [Octri Skills API](https://apis.io/apis/octri-dev/octri-dev-skills-api/) — The Skills API from Octri — 1 operation(s) for skills.
+- [Octri Sso Bypass Allowlist Users API](https://apis.io/apis/octri-dev/octri-dev-sso-bypass-allowlist-users-api/) — The Sso Bypass Allowlist Users API from Octri — 1 operation(s) for sso bypass allowlist users.
+- [Octri Team Memberships API](https://apis.io/apis/octri-dev/octri-dev-team-memberships-api/) — The Team Memberships API from Octri — 1 operation(s) for team memberships.
+- [Octri Threads API](https://apis.io/apis/octri-dev/octri-dev-threads-api/) — The Threads API from Octri — 2 operation(s) for threads.
+- [Octri Tickets API](https://apis.io/apis/octri-dev/octri-dev-tickets-api/) — The Tickets API from Octri — 1 operation(s) for tickets.
+- [Octri Time Tracking Categories API](https://apis.io/apis/octri-dev/octri-dev-time-tracking-categories-api/) — The Time Tracking Categories API from Octri — 1 operation(s) for time tracking categories.
+- [Octri User Task Lists API](https://apis.io/apis/octri-dev/octri-dev-user-task-lists-api/) — The User Task Lists API from Octri — 1 operation(s) for user task lists.
+- [Octri Users API](https://apis.io/apis/octri-dev/octri-dev-users-api/) — The Users API from Octri — 3 operation(s) for users.
+- [Octri Validateshopperid API](https://apis.io/apis/octri-dev/octri-dev-validateshopperid-api/) — The Validateshopperid API from Octri — 1 operation(s) for validateshopperid.
+- [Octri Workspace Memberships API](https://apis.io/apis/octri-dev/octri-dev-workspace-memberships-api/) — The Workspace Memberships API from Octri — 1 operation(s) for workspace memberships.
+- [Octri Workspaces API](https://apis.io/apis/octri-dev/octri-dev-workspaces-api/) — The Workspaces API from Octri — 1 operation(s) for workspaces.
 
 ### Published properties
 
@@ -87,13 +139,11 @@ Event-driven and webhook contracts.
 
 - [Octri Dev Webhooks](https://apis.io/asyncapis/octri-dev/octri-dev-webhooks/)
 
-#### MCP servers (3)
+#### MCP servers (1)
 
 Model Context Protocol servers that expose the API to agents.
 
-- [Moved to /providers/octri-dev/](https://apis.io/servers/octri-dev/octri-dev-mcp-yml/)
-- [@octri/mcp](https://apis.io/servers/octri-dev/octri-mcp/)
-- [overview](https://apis.io/servers/octri-dev/overview/)
+- [octri-dev-mcp.yml](https://apis.io/servers/octri-dev/octri-dev-mcp-yml/)
 
 #### Agentic access (1)
 
@@ -101,13 +151,14 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Octri Agentic Access](https://apis.io/agentic-access/octri-dev/octri-dev-agentic-access/)
 
-#### JSON Schema (10)
+#### JSON Schema (11)
 
 The data models the API reads and writes.
 
 - [GetV1BatchesIdResponse](https://apis.io/schemas/octri-dev/octri-dev-get-v1-batches-id-response/)
 - [octri.json](https://apis.io/schemas/octri-dev/octri-dev-octri-config/)
 - [PostAssistantsResponse](https://apis.io/schemas/octri-dev/octri-dev-post-assistants-response/)
+- [PostAudioSpeechRequest](https://apis.io/schemas/octri-dev/octri-dev-post-audio-speech-request/)
 - [PostAudioTranscriptionsRequest](https://apis.io/schemas/octri-dev/octri-dev-post-audio-transcriptions-request/)
 - [PostCustomersRequest](https://apis.io/schemas/octri-dev/octri-dev-post-customers-request/)
 - [PostCustomersResponse](https://apis.io/schemas/octri-dev/octri-dev-post-customers-response/)
@@ -173,34 +224,34 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 48.9** — developing · rubric 0.25.0 · scored 2026-10-31
+**Kin Score 62.5** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 67.9 |
-| Contract quality | 23.7 |
+| Discoverability | 80.0 |
+| Contract quality | 39.7 |
 | Contract governance | 22.0 |
-| Operational transparency | 31.6 |
-| Developer ergonomics | 63.6 |
-| Access clarity | 76.3 |
+| Operational transparency | 64.3 |
+| Developer ergonomics | 77.9 |
+| Access clarity | 83.0 |
 
-**Agent readiness 18.7** — agent-aware
+**Agent readiness 30.1** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | — |
+| Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
-| MCP Server | — |
+| MCP Server | documented (partial credit) |
 | Auth Clarity | bearer (partial credit) |
-| Idempotency | — |
+| Idempotency | documented (partial credit) |
 | Error Semantics | — |
 | OpenAPI Examples | — |
-| Rate Limit Signal | — |
+| Rate Limit Signal | documented (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | unknown |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | — |
@@ -209,6 +260,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
 
